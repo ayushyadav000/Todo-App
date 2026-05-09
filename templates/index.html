@@ -50,8 +50,8 @@
                <th scope="col">Action</th>
              </tr>
             </thead>
-            <tbody>
-          
+            
+          <tbody>
       {% for todo in allTodo %}
         <tr>
 
@@ -62,9 +62,11 @@
         <td><a href="/update/{{ todo.sno }}" class="btn btn-outline-dark btn-sm ">Update</a></td>
         <td><a href="/delete/{{ todo.sno }}" class="btn btn-outline-dark btn-sm ">Delete</a></td>
       </tr>
-      </tbody>
-</table>
+      
+
     {% endfor %}
+    </tbody>
+    </table>
       {% endif %}
   
     </div>
